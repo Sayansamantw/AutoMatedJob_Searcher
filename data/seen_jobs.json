@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T10:30:52.951938+00:00",
+  "updated_at_utc": "2026-12-12T11:15:41.722212+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -175,6 +175,181 @@
       "source": "Arbeitnow",
       "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/software-engineer-repair-engineering-paris-paris-115330",
       "sent_at": "2026-12-12T10:30:52.950948+00:00"
+    },
+    "0e5c1ef19a01dfc7": {
+      "title": "Software Engineer Bristol / Edinburgh (C2 Pipeline)",
+      "company": "Kaluza",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kaluza/software-engineer-bristol-edinburgh-c2-pipeline-449348",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "81d1acf4462786e3": {
+      "title": "Machine Learning Engineer, TTS",
+      "company": "Cantina Labs",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/160994-machine-learning-engineer-tts",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "a8d1a95a4fe81b7b": {
+      "title": "Machine Learning Engineer, Voice Conversion",
+      "company": "Cantina Labs",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/160999-machine-learning-engineer-voice-conversion",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "e4b8b4a9c391490e": {
+      "title": "Machine Learning Engineer, Core Evaluations",
+      "company": "Cantina Labs",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/160991-machine-learning-engineer-core-evaluations",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "f37ccb38a4c916ad": {
+      "title": "Staff+ Software Engineer, Deployment",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466480008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "ab19a8c965480989": {
+      "title": "Staff+ Software Engineer, Infrastructure (Distributed Systems)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4970314008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "aca329d633cd6b27": {
+      "title": "Software Engineer, Safety Data Flywheel",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "07fc681a7960946a": {
+      "title": "Développeur(euse) logiciel / Software Developer - C#/.NET F/H/X",
+      "company": "Genetec Inc",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/genetec-inc/developpeureuse-logiciel-software-developer-c-net-orleans-54931",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "e6ac9b4ce0138c7a": {
+      "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "e6024b695a06a0a2": {
+      "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "e7370315ed4c0162": {
+      "title": "Software Engineer, Workload Validation",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "8a6669f0fcb190e2": {
+      "title": "Software Engineer, Businesses on ChatGPT",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "bd9b98c0622ac4c0": {
+      "title": "Machine Learning Engineer (L3)",
+      "company": "Twilio",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "358b01b054a4f288": {
+      "title": "AI Engineer - Cybersecurity",
+      "company": "Cohere",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "b08fa0550f75467b": {
+      "title": "Fullstack Data Scientist - freelancer",
+      "company": "Lingaro",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "a5336c4afaad1119": {
+      "title": "(Senior) Software Engineer - Developer Enablement (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-software-engineer-developer-enablement-gilching-470485",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "149141e0ff35af12": {
+      "title": "Software Engineer, Observability & Profiling",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412272008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "c5baabe75710526a": {
+      "title": "Software Engineer - Next.js",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "2b35fbbfb56c3dc8": {
+      "title": "Software Engineer, Runtimes",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "d75105b643eb6153": {
+      "title": "Software Engineer, Website",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5732855004",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "a377f58f1379be41": {
+      "title": "Security Software Engineer",
+      "company": "Tailscale",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-security-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "d1339d7b8ebefe68": {
+      "title": "Infrastructure Software Engineer, Enterprise GenAI",
+      "company": "Scaleai",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "f98c9b052fc112c7": {
+      "title": "Applied AI Engineer, Commercial",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "bfb5341b7c3b4228": {
+      "title": "Applied AI Engineer, Startups (Physical AI)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "1ffd4e762939424e": {
+      "title": "Applied Researcher - Agentic RL",
+      "company": "Prime Intellect",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168260-applied-researcher-agentic-rl",
+      "sent_at": "2026-12-12T11:15:41.721968+00:00"
     }
   },
   "runs": [
@@ -194,6 +369,24 @@
         "WeWorkRemotely": 460,
         "Ashby": 1367,
         "Greenhouse": 2874
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T11:15:41.722149+00:00",
+      "total_fetched": 5266,
+      "matched_count": 216,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "RemoteOK": 100,
+        "Jobicy": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "Lever": 309,
+        "Greenhouse": 2874,
+        "WeWorkRemotely": 460,
+        "Ashby": 1367
       }
     }
   ]
