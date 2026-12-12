@@ -28,6 +28,8 @@ def send_via_smtp(
     if not secrets.recipient_email:
         raise ValueError("RECIPIENT_EMAIL must be configured.")
 
+    app_password = secrets.smtp_app_password.replace(" ", "")
+
     msg = MIMEMultipart("alternative")
     msg["Subject"] = subject
     msg["From"] = f"Job Radar <{secrets.smtp_email}>"
@@ -36,7 +38,16 @@ def send_via_smtp(
     msg.attach(MIMEText(html_body, "html", "utf-8"))
 
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as server:
-        server.login(secrets.smtp_email, secrets.smtp_app_password)
+        try:
+            server.login(secrets.smtp_email, app_password)
+        except (smtplib.SMTPAuthenticationError, smtplib.SMTPServerDisconnected) as exc:
+            # Gmail closes the connection if smtplib retries AUTH LOGIN after a 535 BadCredentials on AUTH PLAIN.
+            raise RuntimeError(
+                "Gmail SMTP authentication failed for SMTP_EMAIL / SMTP_APP_PASSWORD. "
+                "Ensure 2-Step Verification is enabled on your Google Account and "
+                "SMTP_APP_PASSWORD is a valid 16-character Google App Password "
+                "(not your regular Gmail login password)."
+            ) from exc
         server.sendmail(secrets.smtp_email, [secrets.recipient_email], msg.as_string())
 
     logger.info("Digest email sent via Gmail SMTP to %s", secrets.recipient_email)

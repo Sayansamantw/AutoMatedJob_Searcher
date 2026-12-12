@@ -2,8 +2,12 @@ name: Automated Daily Job Search
 
 on:
   schedule:
-    # 09:55 UTC == 03:25 PM (15:25) IST every day
-    - cron: "55 9 * * *"
+    # 10:39 UTC == 04:09 PM (16:09) IST every day
+    - cron: "39 10 * * *"
+    # 10:42 UTC == 04:12 PM (16:12) IST every day
+    - cron: "42 10 * * *"
+    # 10:45 UTC == 04:15 PM (16:15) IST every day
+    - cron: "45 10 * * *"
   workflow_dispatch:
 
 permissions:
