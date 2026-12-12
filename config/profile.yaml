@@ -1,0 +1,224 @@
+candidate:
+  name: "Sayan"
+  email: "sayansamantabirth2005@gmail.com"
+  experience_level: "entry_and_intern" # Targets Intern, New Grad, Fresher, Junior (0-2 yrs)
+
+target_roles:
+  # Primary role families (used for categorization & title relevance scoring)
+  SDE & Entry-Level:
+    - "software engineer"
+    - "software developer"
+    - "sde"
+    - "swe"
+    - "software engineering intern"
+    - "sde intern"
+    - "new grad"
+    - "junior software"
+    - "graduate engineer"
+    - "associate software"
+    - "developer intern"
+  AI & Agentic AI:
+    - "ai engineer"
+    - "agentic ai"
+    - "ai agent"
+    - "llm engineer"
+    - "generative ai"
+    - "genai"
+    - "machine learning engineer"
+    - "ml engineer"
+    - "ml intern"
+    - "ai intern"
+    - "applied ai"
+    - "nlp engineer"
+  Full-Stack & Backend:
+    - "full stack"
+    - "full-stack"
+    - "fullstack"
+    - "backend engineer"
+    - "backend developer"
+    - "api developer"
+    - "python developer"
+    - "node.js developer"
+    - "typescript developer"
+    - "web developer"
+
+skills:
+  # High-signal technical skills (higher weight = stronger match boost)
+  core:
+    - "python"
+    - "typescript"
+    - "javascript"
+    - "java"
+    - "c++"
+    - "go"
+    - "sql"
+  ai_ml:
+    - "llm"
+    - "agent"
+    - "agentic"
+    - "rag"
+    - "langchain"
+    - "langgraph"
+    - "openai"
+    - "gemini"
+    - "pytorch"
+    - "transformers"
+    - "machine learning"
+    - "deep learning"
+    - "vector database"
+    - "mcp"
+  web_backend:
+    - "fastapi"
+    - "django"
+    - "flask"
+    - "react"
+    - "next.js"
+    - "nextjs"
+    - "node.js"
+    - "nodejs"
+    - "express"
+    - "rest api"
+    - "graphql"
+    - "postgresql"
+    - "mongodb"
+    - "redis"
+  infra_tools:
+    - "docker"
+    - "kubernetes"
+    - "aws"
+    - "gcp"
+    - "git"
+    - "github actions"
+    - "ci/cd"
+    - "linux"
+
+locations:
+  remote_keywords:
+    - "remote"
+    - "work from home"
+    - "wfh"
+    - "anywhere"
+    - "distributed"
+    - "global"
+    - "worldwide"
+  india_keywords:
+    - "india"
+    - "bengaluru"
+    - "bangalore"
+    - "hyderabad"
+    - "pune"
+    - "delhi"
+    - "ncr"
+    - "gurugram"
+    - "gurgaon"
+    - "noida"
+    - "kolkata"
+    - "mumbai"
+    - "chennai"
+  us_eu_visa_keywords:
+    - "united states"
+    - "usa"
+    - "europe"
+    - "germany"
+    - "berlin"
+    - "uk"
+    - "london"
+    - "netherlands"
+    - "amsterdam"
+    - "canada"
+    - "visa"
+    - "relocation"
+    - "sponsorship"
+
+filters:
+  # Boost jobs explicitly welcoming students, interns, freshers, or 0-2 yrs
+  junior_boost_keywords:
+    - "intern"
+    - "internship"
+    - "new grad"
+    - "entry level"
+    - "entry-level"
+    - "junior"
+    - "fresher"
+    - "graduate"
+    - "0-2 years"
+    - "0-1 years"
+    - "1+ years"
+    - "associate"
+    - "early career"
+  # Exclude senior/executive roles so your inbox stays clean
+  exclude_title_keywords:
+    - "staff "
+    - "principal"
+    - "director"
+    - "vp "
+    - "vice president"
+    - "head of"
+    - "chief "
+    - "architect"
+    - "engineering manager"
+    - "manager,"
+    - "senior "
+    - "sr."
+    - "sr "
+    - "lead "
+    - "iii"
+    - "iv"
+  # Exclude non-tech roles that sometimes slip into broad boards
+  exclude_non_tech_keywords:
+    - "sales representative"
+    - "account executive"
+    - "customer support"
+    - "recruiter"
+    - "hr specialist"
+    - "marketing manager"
+    - "content writer"
+    - "graphic designer"
+    - "nurse"
+    - "pharmacist"
+  max_age_days: 14
+  min_match_score: 35
+  max_jobs_per_email: 25
+
+sources:
+  enabled:
+    - "remotive"
+    - "arbeitnow"
+    - "jobicy"
+    - "himalayas"
+    - "remoteok"
+    - "weworkremotely"
+    - "greenhouse"
+    - "lever"
+    - "ashby"
+    - "adzuna"
+
+  # Public Greenhouse company board slugs (zero-auth official JSON feeds)
+  greenhouse_boards:
+    - "anthropic"
+    - "scaleai"
+    - "vercel"
+    - "cloudflare"
+    - "gitlab"
+    - "stripe"
+    - "figma"
+    - "coinbase"
+    - "airtable"
+
+  # Public Lever company board slugs (zero-auth official JSON feeds)
+  lever_boards:
+    - "palantir"
+    - "spotify"
+
+  # Public Ashby company board slugs (zero-auth official JSON feeds)
+  ashby_boards:
+    - "openai"
+    - "cohere"
+    - "notion"
+    - "linear"
+    - "perplexity"
+
+digest:
+  subject_prefix: "[Job Radar]"
+  send_when_empty: true
+  retention_days: 45

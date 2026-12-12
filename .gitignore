@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local overrides
+.env
+*.local.yaml
+data/latest_preview.html
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

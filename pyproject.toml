@@ -1,0 +1,14 @@
+[project]
+name = "automated-job-searcher"
+version = "1.0.0"
+description = "Automated multi-source job search pipeline with smart matching and daily email digests."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.3",
+    "PyYAML>=6.0.2",
+    "beautifulsoup4>=4.12.3",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
