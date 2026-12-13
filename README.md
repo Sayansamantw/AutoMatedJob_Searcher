@@ -23,7 +23,7 @@ In your GitHub repository → **Settings → Secrets and variables → Actions**
 
 | Secret | Required? | Description |
 | --- | --- | --- |
-| `SMTP_EMAIL` | Yes (for Gmail) | Your Gmail address (e.g., `sayansamantabirth2005@gmail.com`) |
+| `SMTP_EMAIL` | Yes (for Gmail) | Your Gmail address |
 | `SMTP_APP_PASSWORD` | Yes (for Gmail) | 16-character [Google App Password](https://myaccount.google.com/apppasswords) |
 | `RECIPIENT_EMAIL` | Optional | Defaults to `candidate.email` in `config/profile.yaml` or `SMTP_EMAIL` |
 | `RESEND_API_KEY` | Optional | Alternative to Gmail SMTP if using Resend |
