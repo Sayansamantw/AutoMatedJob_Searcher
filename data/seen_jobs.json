@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T03:57:59.678117+00:00",
+  "updated_at_utc": "2026-12-13T12:53:35.334337+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -700,6 +700,181 @@
       "source": "Greenhouse",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6105394004",
       "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "e2f29c41939a724e": {
+      "title": "[VAGA REMOTA] Desenvolvedor Full Stack (Pleno/Acima)",
+      "company": "SUPRANET TELECOM E INFORMATICA LTDA",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/supranet-telecom-e-informatica-ltda/jobs/vaga-remota-desenvolvedor-full-stack-pleno-acima?utm_source=api",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "b5f856ba1795009b": {
+      "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
+      "company": "Canonical",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "ccb82424af229cff": {
+      "title": "Junior Ubuntu Software Engineer",
+      "company": "Canonical",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "854416b833c567d2": {
+      "title": "Forward Deployed Engineer (all genders)",
+      "company": "Thorit",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/thorit/forward-deployed-engineer-all-genders-boblingen-256767",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "4dacbefd0cc89d1b": {
+      "title": "Software Engineer - Python - Container Images",
+      "company": "Canonical",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "a59ebf5ae6b2979c": {
+      "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
+      "company": "Canonical",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "bad0b2d475aa59d2": {
+      "title": "Software Engineer, Backend",
+      "company": "Sevenroomsuk",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sevenroomsuk/software-engineer-backend-75553",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "da681054dd06157a": {
+      "title": "Software Engineer, Connect",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242244004",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "8c3c5939a135cc7e": {
+      "title": "Software Engineer, Tasks",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6207796004",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "ea789997bafcc44f": {
+      "title": "Software Engineer, Trust & Safety",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "07f73a4b9a650acb": {
+      "title": "Software Engineer, Vercel Agent",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6264524004",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "c3ce4aab9c83a757": {
+      "title": "Software Engineer Intern (2027)",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "d77c87f8c1f4b1d7": {
+      "title": "Software Engineer Intern (2027) - Austin, TX",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "a9bf8c71cabd5b98": {
+      "title": "Software Engineer, Security Platform",
+      "company": "Coinbase",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "d4be5d35efe30f3f": {
+      "title": "Applied Researcher - Scientific AI",
+      "company": "Prime Intellect",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168269-applied-researcher-scientific-ai",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "6965740a6ff4bcfe": {
+      "title": "Backend Engineer - Integration Platform",
+      "company": "BLP Digital AG",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/backend-engineer-integration-platform-zurich-389871",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "b2f8d3354eb5d1de": {
+      "title": "Software Engineer (Golang), Sandbox",
+      "company": "Mistral.ai",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/software-engineer-golang-sandbox-paris-492645",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "521f43ca41ee43db": {
+      "title": "Software Engineer (Golang), Serverless Containers",
+      "company": "Mistral.ai",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/software-engineer-golang-serverless-containers-paris-238589",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "4d21cd247168af02": {
+      "title": "Software Engineer (Golang), Storage",
+      "company": "Mistral.ai",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/software-engineer-golang-storage-paris-214534",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "d949deab4e6c8cb8": {
+      "title": "Senior+ Software Engineer, Legal Tech",
+      "company": "Anthropic",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-senior-software-engineer-legal-tech?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "735b1a2b0fadc1de": {
+      "title": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "company": "GitLab",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-source-code-repository-services-ruby?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "96715a51d5fcaa9a": {
+      "title": "Software Engineer, Trust & Safety",
+      "company": "Notion",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "3fd88feadf8c6094": {
+      "title": "Software Engineer, Wallets, Liquidity and Bridging Team",
+      "company": "Coinbase",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/8139750?gh_jid=8139750",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "66f4ebcabee21ee6": {
+      "title": "Full-Stack Software Engineer, Signals",
+      "company": "Reddit",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-full-stack-software-engineer-signals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "811fed8bce3ccd8c": {
+      "title": "Software Engineer, Inference Services - Multicloud",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+      "sent_at": "2026-12-13T12:53:35.334060+00:00"
     }
   },
   "runs": [
@@ -771,6 +946,24 @@
         "Arbeitnow": 600,
         "WeWorkRemotely": 477,
         "Lever": 309,
+        "Ashby": 1369,
+        "Greenhouse": 2872
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T12:53:35.334269+00:00",
+      "total_fetched": 5263,
+      "matched_count": 207,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "RemoteOK": 100,
+        "Jobicy": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "Lever": 309,
+        "WeWorkRemotely": 476,
         "Ashby": 1369,
         "Greenhouse": 2872
       }
