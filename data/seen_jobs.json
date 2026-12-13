@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T11:15:41.722212+00:00",
+  "updated_at_utc": "2026-12-13T02:18:13.530823+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -350,6 +350,181 @@
       "source": "Jobicy",
       "url": "https://jobicy.com/jobs/168260-applied-researcher-agentic-rl",
       "sent_at": "2026-12-12T11:15:41.721968+00:00"
+    },
+    "a9fa4bbf27479709": {
+      "title": "Fullstack Python Developer",
+      "company": "Lingaro",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168605-fullstack-python-developer",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "76b10be99b224028": {
+      "title": "Full Stack Developer - Java & React (f/m/d)",
+      "company": "ecosio",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "62274537ea28cdf5": {
+      "title": "Fullstack Java Developer",
+      "company": "Lingaro",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168604-fullstack-java-developer",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "c71d9615ebb26271": {
+      "title": "Associate GenAI Engineer",
+      "company": "dataiku",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/associate-genai-engineer-paris-299970",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "337fead08d8392ab": {
+      "title": "Software Engineer - Java",
+      "company": "Xdesign",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/software-engineer-java-338169",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "153cac086f48f8d5": {
+      "title": "GenAI Engineer",
+      "company": "dataiku",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/genai-engineer-paris-359761",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "b05de18600de25a4": {
+      "title": "Machine Learning Engineer – Agentic Command & Control (All genders)",
+      "company": "Skdse",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/machine-learning-engineer-agentic-command-control-all-genders-berlin-munich-bavaria-227323",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "aff87ea99d15a696": {
+      "title": "Software Engineer II – Platform Observability & Analytics",
+      "company": "Elastic",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/elastic/software-engineer-ii-platform-observability-analytics-343795",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "271cd7a638abdf66": {
+      "title": "ML / AI Engineer",
+      "company": "Lingaro",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168612-ml-ai-engineer",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "263367b016a64c51": {
+      "title": "Machine Learning Engineer L2",
+      "company": "Twilio",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l2?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "70c1f581e6ea464f": {
+      "title": "Software Engineer II",
+      "company": "Indeed",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/indeed-jobs/jobs/software-engineer-ii?utm_source=api",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "89b2e2cc649a5587": {
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "company": "Affirm",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-merchant-pricing-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "48ab65ae6ec8ba86": {
+      "title": "Web Developer | Full Time (m/w/d)",
+      "company": "CONROO GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "3a7af5af659a1533": {
+      "title": "AI Engineer",
+      "company": "CCS Connects",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/ai-engineer-woerden-441188",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "7487ed9b99503cab": {
+      "title": "IT Systems & AI Engineer",
+      "company": "loveholidays",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/loveholidays/it-systems-ai-engineer-london-397987",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "114d60a5d133dc4d": {
+      "title": "Staff+ Software Engineer, Multi-Agent Systems",
+      "company": "anthropic",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/staff-software-engineer-multi-agent-systems-london-30040",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "fb3c970eb8a0f87f": {
+      "title": "Software Engineer (L2) Supernetwork",
+      "company": "Twilio",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/164140-software-engineer-l2-supernetwork",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "1132191a67c4b683": {
+      "title": "Forward Deployed AI Engineer, Travel Intelligence",
+      "company": "Hopper",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168563-forward-deployed-ai-engineer-travel-intelligence",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "8b29579b6a7c43d7": {
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "2b94768dfa483d6c": {
+      "title": "Founding Product Engineer, AI & Full-stack",
+      "company": "Eleve Talent",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "d5a871ab0773947c": {
+      "title": "Software Engineer Java - Freelance",
+      "company": "mirakllabs",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/software-engineer-java-freelance-bordeaux-74485",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "5a8591516f02bd9c": {
+      "title": "Software Engineer",
+      "company": "Carrot",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168504-software-engineer-19",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "9afc270996fd78b0": {
+      "title": "Software Engineer (Rust)",
+      "company": "Sonarsource",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/software-engineer-rust-geneva-473750",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "a31e86adb33a73fe": {
+      "title": "Software Engineer",
+      "company": "Benchmark",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/benchmark/software-engineer-almelo-495422",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "03c3375ca91b7e42": {
+      "title": "Software Engineer, Secrets Infrastructure",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7396679",
+      "sent_at": "2026-12-13T02:18:13.530455+00:00"
     }
   },
   "runs": [
@@ -387,6 +562,24 @@
         "Greenhouse": 2874,
         "WeWorkRemotely": 460,
         "Ashby": 1367
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T02:18:13.530732+00:00",
+      "total_fetched": 5248,
+      "matched_count": 210,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "Jobicy": 100,
+        "RemoteOK": 100,
+        "Adzuna": 0,
+        "WeWorkRemotely": 477,
+        "Arbeitnow": 600,
+        "Lever": 309,
+        "Ashby": 1369,
+        "Greenhouse": 2872
       }
     }
   ]
