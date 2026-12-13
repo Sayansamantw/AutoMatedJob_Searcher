@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T12:53:35.334337+00:00",
+  "updated_at_utc": "2026-12-13T20:57:29.088017+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -875,6 +875,181 @@
       "source": "Ashby",
       "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
       "sent_at": "2026-12-13T12:53:35.334060+00:00"
+    },
+    "0a43f00235d6a6d8": {
+      "title": "Full Stack Engineer (m/w/d)",
+      "company": "SECAIR GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/secair-gmbh/full-stack-engineer-berlin-322910",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "58f87ff1640f5149": {
+      "title": "AI Engineer (m/w/d)",
+      "company": "Tech-Recruiting.de",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/tech-recruitingde/ai-engineer-oldenburg-192695",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "2206cf70781f0a07": {
+      "title": "Software Engineer - Spark (APAC)",
+      "company": "Supabase",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "33945f1f4c409e8d": {
+      "title": "Intermediate Backend Engineer, Abuse Engineering",
+      "company": "GitLab",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-abuse-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "19d52c6f69038001": {
+      "title": "Trading Data Software Engineer",
+      "company": "Imc",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/imc/trading-data-software-engineer-amsterdam-163950",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "8bf9d94f74aff77f": {
+      "title": "Développeur Fullstack H/F",
+      "company": "Capfigroupe",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/capfigroupe/developpeur-fullstack-h-f-paris-paris-210734",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "613724e1f5bc8083": {
+      "title": "Intermediate Fullstack Engineer, Subscription Lifecycle",
+      "company": "Gitlab",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "15feecb56c293e23": {
+      "title": "EMEA Communications Associate",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506393008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "59d3d64a82eba5c6": {
+      "title": "Software Engineer, Education",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5389305008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "fa74e8cf7aa95055": {
+      "title": "Staff+ Software Engineer, Auth & Identity",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5398227008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "170653f785032833": {
+      "title": "Staff+ Software Engineer, Cybersecurity Products",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5063007008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "e3a66cfe7341e066": {
+      "title": "Staff+ Software Engineer, Databases",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5301750008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "bce0234415445cf4": {
+      "title": "Staff+ Software Engineer, Developer Acceleration",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5290360008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "f581e5af445d851f": {
+      "title": "Staff+ Software Engineer, Safeguards Data",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5379140008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "6d5fdc719ed9cc3e": {
+      "title": "Staff+ Software Engineer, Safeguards Evals",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477379008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "5dc513fa672ffde3": {
+      "title": "Staff+ Software Engineer, VectorDB",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458044008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "81f946f015b536ef": {
+      "title": "Security Software Engineer, IAM",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "a8b748bc3732ffcb": {
+      "title": "Software Engineer, AI Gateway",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5798406004",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "7647475757b041ea": {
+      "title": "Software Engineer, Backend",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "06b927d828eb08c7": {
+      "title": "Software Engineer, Compute",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6240736004",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "89a4feb1f3852b81": {
+      "title": "Software Engineer, Platform",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "c21be56acf72dee2": {
+      "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437172008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "911050558dd6e95f": {
+      "title": "Applied AI Engineer, Enterprise",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390754008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "27f6c8b4648fc030": {
+      "title": "Applied AI Engineer, Public Sector",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445410008",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "706f4ac55c17f359": {
+      "title": "Software Engineer - Expenses Team",
+      "company": "BLP Digital AG",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-expenses-team-zurich-73807",
+      "sent_at": "2026-12-13T20:57:29.087790+00:00"
     }
   },
   "runs": [
@@ -966,6 +1141,24 @@
         "WeWorkRemotely": 476,
         "Ashby": 1369,
         "Greenhouse": 2872
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T20:57:29.087969+00:00",
+      "total_fetched": 5268,
+      "matched_count": 198,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "Jobicy": 100,
+        "RemoteOK": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "WeWorkRemotely": 481,
+        "Greenhouse": 2872,
+        "Ashby": 1370,
+        "Lever": 309
       }
     }
   ]
