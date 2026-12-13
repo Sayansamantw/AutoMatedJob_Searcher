@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T02:18:13.530823+00:00",
+  "updated_at_utc": "2026-12-13T03:57:59.678117+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -525,6 +525,181 @@
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=7396679",
       "sent_at": "2026-12-13T02:18:13.530455+00:00"
+    },
+    "9f2740374080a896": {
+      "title": "Purdue Global Machine Learning and Software Engineer - Temporary Support | Remot",
+      "company": "Purdue University",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/purdue-university/jobs/purdue-global-machine-learning-and-software-engineer-temporary-support-remot?utm_source=api",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "623f5b016873d4b7": {
+      "title": "Software Engineer, Infrastructure Security",
+      "company": "Notion",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "ab49710b3cd72101": {
+      "title": "Machine Learning Engineer 1",
+      "company": "Abnormal",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "2c7a8e863c60a905": {
+      "title": "Intermediate Backend Engineer, Pipeline Authoring",
+      "company": "Gitlab",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8773028002",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "1945c9ca6a65300a": {
+      "title": "Founding Mobile Software Engineer",
+      "company": "SentiLink",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "cb526a100f24133c": {
+      "title": "Backend Engineer, Trusted Agentic Development",
+      "company": "Gitlab",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "b0b02709ce1306cd": {
+      "title": "Machine Learning Engineer 4",
+      "company": "Twilio",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "3c07a431915a46b3": {
+      "title": "Frontend Software Engineer, Dots",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "37538d3eb377d2ad": {
+      "title": "Software Engineer II, EPD Ads",
+      "company": "Pinterest",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "7a4ffdeaf0c3ba6d": {
+      "title": "Software Engineer, Backend",
+      "company": "Adaptyv",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-backend-lausanne-132590",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "7d7cc5543c9aa977": {
+      "title": "Applied AI Lead",
+      "company": "Instacart",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/instacart-applied-ai-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "5bdbf59653d62da5": {
+      "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management",
+      "company": "Gitlab",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8688078002",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "da476fbc5499e5fd": {
+      "title": "Staff+ Software Engineer, Account Abuse (Machine Learning)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5436293008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "8962a9ed3fe9c4ca": {
+      "title": "Staff+ Software Engineer, Claude Managed Agents",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5395767008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "f349b1055655333c": {
+      "title": "Staff+ Software Engineer, Data Infrastructure",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5114768008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "250349094b3efb95": {
+      "title": "Staff+ Software Engineer, Distributed Systems",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424404008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "ac7510165ce6a7d6": {
+      "title": "Staff+ Software Engineer, Inference Velocity",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5257650008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "c6d3ca86cbb6e8f9": {
+      "title": "Staff+ Software Engineer, Memory & Search",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "8342f26d43fa975c": {
+      "title": "Staff+ Software Engineer, People Products",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119468008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "3f209faa7927089f": {
+      "title": "Staff+ Software Engineer, Platform Distribution",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397005008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "0d6f00da8c420ae1": {
+      "title": "Staff+ Software Engineer, Public Sector",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5205704008",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "ce2c98f458f0b194": {
+      "title": "Software Engineer - Product",
+      "company": "Mercury",
+      "source": "WeWorkRemotely",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "616536feba1d3b4c": {
+      "title": "Software Engineer, Agent Auth",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242246004",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "59e167a3a0c2da0f": {
+      "title": "Software Engineer, Agentic Infrastructure",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6199608004",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
+    },
+    "d654bce98ea852e2": {
+      "title": "Software Engineer, CDN Content",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6105394004",
+      "sent_at": "2026-12-13T03:57:59.677899+00:00"
     }
   },
   "runs": [
@@ -577,6 +752,24 @@
         "Adzuna": 0,
         "WeWorkRemotely": 477,
         "Arbeitnow": 600,
+        "Lever": 309,
+        "Ashby": 1369,
+        "Greenhouse": 2872
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-13T03:57:59.678054+00:00",
+      "total_fetched": 5248,
+      "matched_count": 210,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "Jobicy": 100,
+        "RemoteOK": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "WeWorkRemotely": 477,
         "Lever": 309,
         "Ashby": 1369,
         "Greenhouse": 2872
