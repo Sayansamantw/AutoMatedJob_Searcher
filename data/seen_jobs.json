@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T09:26:09.613022+00:00",
+  "updated_at_utc": "2026-12-14T10:34:36.806022+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -1400,6 +1400,181 @@
       "source": "Greenhouse",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5146298008",
       "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "9a75a7999c224275": {
+      "title": "Web Developer Intern (f/m/d) - voluntary internship, up to 3 months",
+      "company": "Millibar Technologies",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/web-developer-intern-voluntary-internship-up-to-3-months-berlin-118339",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "0fafee24fb3c46f7": {
+      "title": "Staff+ Software Engineer, Claude Design",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477746008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "f8f9b9c5565eb982": {
+      "title": "Staff+ Software Engineer, Claude for Platforms",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392335008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "38ce8e9b08a6689c": {
+      "title": "Staff+ Software Engineer, Consumer",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477652008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "3c0b8f33973e30a3": {
+      "title": "Staff+ Software Engineer, Enterprise (Platform)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5288742008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "200d739dbaf0b364": {
+      "title": "Staff+ Software Engineer, Full-stack",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5174747008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "c492d2fbe4c31b59": {
+      "title": "Staff+ Software Engineer, Payment Fraud",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5325909008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "b763f5fc529c0c7f": {
+      "title": "Staff+ Software Engineer, Platform Acceleration",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5451889008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "5ddacbeb2e7093f6": {
+      "title": "Staff+ Software Engineer, Platform Intelligence",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472201008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "eb437d542b2a4c30": {
+      "title": "Staff+ Software Engineer, Platform Portability",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5397131008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "406a2e853f6fd228": {
+      "title": "Staff+ Software Engineer, Platform Safety",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "7fbbfa09d49b0d30": {
+      "title": "Staff+ Software Engineer, Safeguards",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4951844008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "a692607011e64235": {
+      "title": "Staff+ Software Engineer, Safeguards Human Review Tooling",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5342935008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "cef0dcb15da38dab": {
+      "title": "Staff+ Software Engineer, Safeguards Model Releases",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "8acee9af85da6c5d": {
+      "title": "Staff+ Software Engineer, STEM",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468901008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "8d2efbe2eec989df": {
+      "title": "Staff+ Software Engineer, Storage + Transfer",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428950008",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "278cf87f1f5cfb63": {
+      "title": "Value Engineering Lead, West",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/ab2b7921-1b08-432b-a04b-f6cdc03803ad",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "7d5e84b8c3cc5d92": {
+      "title": "Value Engineering Lead, East",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/2c5a7784-5f89-44f8-bea1-8db56f585fad",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "ab7727c8135b7213": {
+      "title": "Medior SEO Consultant",
+      "company": "Vmlenterprisesolutions",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/medior-seo-consultant-amsterdam-375282",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "2b5fe73f4d9d445f": {
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "company": "Cohere",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "6125c38c9d238348": {
+      "title": "Growth - Digital Marketing (Business)",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "0b32664e04e65c61": {
+      "title": "Full-Stack Software Engineer, Child Safety Tools & Systems",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "b27fa5ea3371557b": {
+      "title": "Full-Stack Software Engineer, Child Safety Tools & Systems (London)",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/8ddb799f-f0c7-4df8-9665-5016a1f39da3",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "0106e17c253703e9": {
+      "title": "Machine Learning Engineer",
+      "company": "Faculty",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/faculty/machine-learning-engineer-london-483744",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
+    },
+    "eba47a35fb5d0529": {
+      "title": "Software Engineer, Differentiated Onboarding",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+      "sent_at": "2026-12-14T10:34:36.805751+00:00"
     }
   },
   "runs": [
@@ -1545,6 +1720,24 @@
         "WeWorkRemotely": 475,
         "Ashby": 1369,
         "Greenhouse": 2874
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T10:34:36.805958+00:00",
+      "total_fetched": 5234,
+      "matched_count": 198,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "RemoteOK": 100,
+        "Jobicy": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "WeWorkRemotely": 475,
+        "Ashby": 1369,
+        "Greenhouse": 2875,
+        "Lever": 309
       }
     }
   ]
