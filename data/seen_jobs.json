@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T02:11:22.643127+00:00",
+  "updated_at_utc": "2026-12-14T09:26:09.613022+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -1225,6 +1225,181 @@
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8264687?gh_jid=8264687",
       "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "14e7d84efe92631f": {
+      "title": "Full Stack Software Engineer",
+      "company": "Wayflyer",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161930-full-stack-software-engineer-3",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "82a8f972eac7c867": {
+      "title": "Binance Accelerator Program - Applied AI Application Engineer",
+      "company": "Binance",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "cc5a393672f686db": {
+      "title": "Embedded Software Engineer - Real-Time Systems",
+      "company": "Quest Defense Systems &#038; Solutions, Inc.",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161970-embedded-software-engineer-real-time-systems",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "0b4f87ca003dbac6": {
+      "title": "Frontend Software Engineer",
+      "company": "Wayflyer",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161933-frontend-software-engineer",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "70883bb66329d59a": {
+      "title": "Backend Software Engineer",
+      "company": "Wayflyer",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161926-backend-software-engineer-3",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "2cdf747055726112": {
+      "title": "Full Stack Web Engineer",
+      "company": "Fueled",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/155231-full-stack-web-engineer",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "c46568d73b255bb4": {
+      "title": "Embedded Software Engineer - Multicore Platforms & Avionics Networking",
+      "company": "Quest Defense Systems &#038; Solutions, Inc.",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161968-embedded-software-engineer-multicore-platforms-avionics-networking",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "2bb5b71822d40e3b": {
+      "title": "Software Engineer, Backend (Platform)",
+      "company": "Valinor Enterprises, Inc.",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161723-software-engineer-backend-platform",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "48a0f3bd9b554513": {
+      "title": "Fullstack Software Developer (m/w/d) – Java, Angular",
+      "company": "isento GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-259436",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "06571d9ae97db52a": {
+      "title": "Operations & Automation Associate",
+      "company": "Nous",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/operations-automation-associate-london-151137",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "c954c45e1975e55b": {
+      "title": "Software Developer - Fokus Secure Software Development (m/w/d)",
+      "company": "isento GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/software-developer-fokus-secure-software-development-nuremberg-399463",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "5a91640cbda8ae7a": {
+      "title": "Fullstack Developer (F# / C#) - Brand Payment - Freelance (W/M/X)",
+      "company": "Veepee",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/veepee/fullstack-developer-f-c-brand-payment-freelance-paris-170619",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "29b6445e9b1902ad": {
+      "title": "Product Manager",
+      "company": "Nous",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/product-manager-london-148357",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "a96f0c749cf98e57": {
+      "title": "Software Engineer - Egress (Go/Rust)",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8195746?gh_jid=8195746",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "a2b77c2fa5332e28": {
+      "title": "Embedded Software Engineer – Flight Management System (FMS)",
+      "company": "Quest Defense Systems &#038; Solutions, Inc.",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161966-embedded-software-engineer-flight-management-system-fms",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "e876683647f6616a": {
+      "title": "Model Performance Software Engineer, Claude Code",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5098025008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "74a510fcc819238a": {
+      "title": "Security Software Engineer, Detection & Response Platform",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4595463008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "d50bec56208caa34": {
+      "title": "Software Engineer, Model-to-Product Behavior Engineering",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487188008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "487eec6c1cc81591": {
+      "title": "Software Engineer, Research Tools",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4981828008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "955b23bf4d876bb9": {
+      "title": "Software Engineer, Tokens and Prompt Structures",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5421263008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "68c4c6e5ba546812": {
+      "title": "Staff+ Fullstack Software Engineer, Safeguards Engineering",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369710008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "deefbf1a12f91389": {
+      "title": "Staff+ Software Engineer, Access Programs",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433814008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "d1c29c6e03654fe0": {
+      "title": "Staff+ Software Engineer, Account Abuse",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5123039008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "eaa5373a6438440e": {
+      "title": "Staff+ Software Engineer, Backend",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5174755008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
+    },
+    "fb886c2e0d6f582e": {
+      "title": "Staff+ Software Engineer, Billing Platform",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5146298008",
+      "sent_at": "2026-12-14T09:26:09.612614+00:00"
     }
   },
   "runs": [
@@ -1352,6 +1527,24 @@
         "Lever": 309,
         "Greenhouse": 2873,
         "Ashby": 1367
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T09:26:09.612950+00:00",
+      "total_fetched": 5245,
+      "matched_count": 197,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "Jobicy": 100,
+        "RemoteOK": 100,
+        "Adzuna": 0,
+        "Lever": 309,
+        "Arbeitnow": 600,
+        "WeWorkRemotely": 475,
+        "Ashby": 1369,
+        "Greenhouse": 2874
       }
     }
   ]
