@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T20:57:29.088017+00:00",
+  "updated_at_utc": "2026-12-14T02:11:22.643127+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -1050,6 +1050,181 @@
       "source": "Arbeitnow",
       "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-expenses-team-zurich-73807",
       "sent_at": "2026-12-13T20:57:29.087790+00:00"
+    },
+    "1a0e87cd8328c5c9": {
+      "title": "AI Engineer",
+      "company": "AIS (Applied Information Sciences)",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/ais-applied-information-sciences/jobs/ai-engineer?utm_source=api",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "20f9576ebf5ff621": {
+      "title": "Applied AI, Research Engineer",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390811008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "5d3fd5453a759e62": {
+      "title": "Security Software Engineer, Claude Code",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "3e91ad9ff0eb35aa": {
+      "title": "Software Engineer, Beneficial Deployments",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4942024008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "b5a586c6a0502108": {
+      "title": "Software Engineer, Labs",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5017202008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "f8bbfd82dcb92988": {
+      "title": "Staff+ Software Engineer, Account Creation",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433813008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "03ee6e133b77116f": {
+      "title": "Staff+ Software Engineer, Caching",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5301737008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "7f2acfe9732e022d": {
+      "title": "Staff+ Software Engineer, Claude App Infrastructure",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5065894008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "963df471c0795b83": {
+      "title": "Staff+ Software Engineer, Claude Science",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5412734008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "eafde9e0e89ab861": {
+      "title": "Staff+ Software Engineer, Enterprise AI Products",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5368034008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "44c5ec77cadff9d4": {
+      "title": "Staff+ Software Engineer, Enterprise (Full Stack)",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454882008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "72fdf75da0ae2d92": {
+      "title": "Staff+ Software Engineer, Enterprise Knowledge Work",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5289450008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "be287e9d216a7b3e": {
+      "title": "Staff+ Software Engineer, Experimentation",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5290468008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "b1159c7bfbedf8b9": {
+      "title": "Staff+ Software Engineer, GRC Platform",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5250091008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "dc1d7ab1a4f194aa": {
+      "title": "Staff+ Software Engineer, Internal Tooling Platform",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "cf87172fd9963705": {
+      "title": "Staff+ Software Engineer, ML Inference Path",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419869008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "f85dbcdd82d387dd": {
+      "title": "Staff+ Software Engineer, ML Sampling Path",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5419868008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "8fd91896cd3c1e9b": {
+      "title": "Staff+ Software Engineer, Observability",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5139910008",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "8a35e59d7b49ed6c": {
+      "title": "Technical Curriculum Developer",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/6a54037b-0a71-497c-b665-a9c35a806a19",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "d0b552474d437bbc": {
+      "title": "Software Engineer gebouwautomatisering",
+      "company": "VDK Groep B.V.",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/software-engineer-gebouwautomatisering-twello-51298",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "9f56845c34c3a55a": {
+      "title": "Finance Associate",
+      "company": "BLP Digital AG",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/finance-associate-zurich-242575",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "2703c51e645331c5": {
+      "title": "Software Engineer, Agentic Commerce",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "aaa754a459f4f145": {
+      "title": "Software Engineer, Vulnerability Management",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384567",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "3d92c11613928087": {
+      "title": "GTM Strategy & Operations, Technical Success",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/95e2b31d-8b07-4b66-8e17-8204743447f2",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
+    },
+    "82f1bb98bf7d5ae2": {
+      "title": "Software Engineer, Agentic Discovery",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8264687?gh_jid=8264687",
+      "sent_at": "2026-12-14T02:11:22.642879+00:00"
     }
   },
   "runs": [
@@ -1159,6 +1334,24 @@
         "Greenhouse": 2872,
         "Ashby": 1370,
         "Lever": 309
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-14T02:11:22.643059+00:00",
+      "total_fetched": 5254,
+      "matched_count": 194,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "RemoteOK": 100,
+        "Jobicy": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "WeWorkRemotely": 479,
+        "Lever": 309,
+        "Greenhouse": 2873,
+        "Ashby": 1367
       }
     }
   ]
