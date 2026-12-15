@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T07:56:07.270766+00:00",
+  "updated_at_utc": "2026-12-15T07:57:02.433850+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -1750,6 +1750,181 @@
       "source": "Arbeitnow",
       "url": "https://www.arbeitnow.com/jobs/companies/reimagine/full-stack-engineer-munchen-176108",
       "sent_at": "2026-12-15T07:56:07.270491+00:00"
+    },
+    "aaeb242c5ba97ced": {
+      "title": "Software Engineer",
+      "company": "BLP Digital AG",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/blp-digital-ag/software-engineer-zurich-69982",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "a863c3641ab69c5d": {
+      "title": "Software Engineer",
+      "company": "Keyfactorinc",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/keyfactorinc/software-engineer-zurich-422637",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "151930968aa6bad5": {
+      "title": "Software Engineer .NET (F#/C#) – GraphQL & Client Reporting",
+      "company": "PROSTAFF Schweiz GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/software-engineer-net-f-c-graphql-client-reporting-zurich-388237",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "f2329eab5f517eed": {
+      "title": "Software Engineer, Web (Full stack)",
+      "company": "Amo",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/amo/software-engineer-web-full-stack-paris-440479",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "d32bdb6103ddb8f5": {
+      "title": "Software Engineer, Web (Growth)",
+      "company": "Amo",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/amo/software-engineer-web-growth-paris-180906",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "2019cfbd12ab2528": {
+      "title": "Data Scientist Engineering (m/w/d)",
+      "company": "Actana Consulting Services GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/actana-consulting-services-gmbh/data-scientist-engineering-munich-394531",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "7588da1e5a1235c0": {
+      "title": "Founding Engineer, Verticals",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/9e1a3c73-62bc-41b6-a485-7779dc8cc176",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "3ac055df8572264d": {
+      "title": "Machine Learning Engineer",
+      "company": "Helm.ai",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168895-machine-learning-engineer-10",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "fa13780188264f38": {
+      "title": "Full-stack Developer",
+      "company": "Novaspace",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/novaspace/full-stack-developer-paris-france-275309",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "2b0291d2713ce879": {
+      "title": "Forward Deployed Engineer",
+      "company": "Cyclomedia Technology",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/forward-deployed-engineer-zaltbommel-223643",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "90b5c93fc25faa2e": {
+      "title": "Software Engineer Fullstack - CDI Paris - Theodo Extend",
+      "company": "Theodo",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/software-engineer-fullstack-cdi-paris-theodo-extend-408177",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "6441c305ac259e01": {
+      "title": "AI Software Engineer (m/w/d)",
+      "company": "Cyrus Digital GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cyrus-digital-gmbh/ai-software-engineer-munich-54036",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "622cf30fb862e951": {
+      "title": "Staff+ Software Engineer, Developer Experience",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "9137b826594dc33a": {
+      "title": "Stardex - Full Stack Engineer",
+      "company": "Silver.dev",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169043-stardex-full-stack-engineer",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "f97859d4d104d4f0": {
+      "title": "AI Applied Engineer Intern",
+      "company": "Artefact",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/artefact/ai-applied-engineer-intern-lausanne-vaud-zurich-89884",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "261a5ec642334361": {
+      "title": "Systems & Infrastructure Engineer - Robotics (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/systems-infrastructure-engineer-robotics-rostock-369384",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "70cec6178caf070a": {
+      "title": "System Test Engineer (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/system-test-engineer-gilching-263339",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "68d611f5fe311b3e": {
+      "title": "Change & Communications Consultant (AI Adoption) - Contract Role",
+      "company": "Project Blackbook",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/project-blackbook/change-communications-consultant-ai-adoption-contract-role-london-153008",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "6f592370e2d3fcfb": {
+      "title": "Forward Deployed Engineer",
+      "company": "Snaplogic",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/snaplogic/forward-deployed-engineer-united-kingdom-399852",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "1fe608642358fec3": {
+      "title": "Research Engineer, Notion Labs",
+      "company": "Notion",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "379dcbcbf02c0df6": {
+      "title": "Product Security Engineer",
+      "company": "Vercel",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6102343004",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "2ae207d955c003cf": {
+      "title": "Software Engineer, CDN Configuration Group",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8188899?gh_jid=8188899",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "ce17c71c3fc1e98b": {
+      "title": "Software Engineer, Cloudflare for SaaS",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8250155?gh_jid=8250155",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "2ee8fc4b48704b01": {
+      "title": "Software Engineer, Cloudflare Network Interconnect",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8088751?gh_jid=8088751",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "6bf2d8f82fe7ea18": {
+      "title": "Software Engineer, Deploy at Scale",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7302931?gh_jid=7302931",
+      "sent_at": "2026-12-15T07:57:02.433518+00:00"
     }
   },
   "runs": [
@@ -1931,6 +2106,24 @@
         "Lever": 310,
         "Greenhouse": 2869,
         "Ashby": 1369
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T07:57:02.433765+00:00",
+      "total_fetched": 5274,
+      "matched_count": 208,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "RemoteOK": 100,
+        "Jobicy": 100,
+        "Adzuna": 0,
+        "WeWorkRemotely": 449,
+        "Lever": 310,
+        "Arbeitnow": 600,
+        "Ashby": 1369,
+        "Greenhouse": 2869
       }
     }
   ]
