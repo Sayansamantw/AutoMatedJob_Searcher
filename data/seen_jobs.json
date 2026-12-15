@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T07:57:02.433850+00:00",
+  "updated_at_utc": "2026-12-15T09:33:39.459047+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -1925,6 +1925,83 @@
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7302931?gh_jid=7302931",
       "sent_at": "2026-12-15T07:57:02.433518+00:00"
+    },
+    "9cbc02e511dbfbe8": {
+      "title": "ML Engineer / MLOps – Kubernetes-Betrieb und ML-Modelle in Produktion, Python (m/w/d)",
+      "company": "Rockstardevelopers GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ml-engineer-mlops-kubernetes-betrieb-und-ml-modelle-in-produktion-python-stuttgart-135958",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "76599e9f47c490ed": {
+      "title": "PhD Machine Learning Engineer, Intern",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "207569772c3fe997": {
+      "title": "Software Engineer, FL",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8158920?gh_jid=8158920",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "a329e8127ce1962a": {
+      "title": "Software Engineer, Mobile SDK",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8248635?gh_jid=8248635",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "81549ebe0f14b8c3": {
+      "title": "Software Engineer, Network Performance & Reliability (Argo)",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7446310?gh_jid=7446310",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "50fbed9e63ba919c": {
+      "title": "Software Engineer, R2 Gateway",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8155463?gh_jid=8155463",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "2ea1b01927c2ae1e": {
+      "title": "Software Engineer, Rulesets",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8159348?gh_jid=8159348",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "01e3bc80be1a1119": {
+      "title": "Software Engineer (Threat Intelligence), Cloudforce One",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7309174?gh_jid=7309174",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "72396cfc301476ab": {
+      "title": "Software Engineer, Workers Deploy & Config",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7377424?gh_jid=7377424",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "928170f01cde8997": {
+      "title": "Vulnerability Defense Software Engineer, Cloudforce One",
+      "company": "Cloudflare",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8245503?gh_jid=8245503",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "ec4ff776b2d4aa7e": {
+      "title": "Software Engineer",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318509",
+      "sent_at": "2026-12-15T09:33:39.458811+00:00"
     }
   },
   "runs": [
@@ -2124,6 +2201,24 @@
         "Arbeitnow": 600,
         "Ashby": 1369,
         "Greenhouse": 2869
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-15T09:33:39.458978+00:00",
+      "total_fetched": 5252,
+      "matched_count": 208,
+      "sent_count": 11,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 12,
+        "Jobicy": 100,
+        "RemoteOK": 100,
+        "Adzuna": 0,
+        "Lever": 310,
+        "Arbeitnow": 600,
+        "WeWorkRemotely": 449,
+        "Ashby": 1373,
+        "Greenhouse": 2873
       }
     }
   ]
