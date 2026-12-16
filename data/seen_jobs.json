@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T09:33:39.459047+00:00",
+  "updated_at_utc": "2026-12-16T04:51:48.196003+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -2002,6 +2002,181 @@
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8318509",
       "sent_at": "2026-12-15T09:33:39.458811+00:00"
+    },
+    "52d3e3f108f0f147": {
+      "title": "Full Stack developer",
+      "company": "RaiseMyFunds",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/raisemyfunds/jobs/full-stack-developer?utm_source=api",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "f0129a1b32ed74cf": {
+      "title": "Junior Backend Engineer (all genders) - Berlin (hybrid)",
+      "company": "Linro",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/linro/junior-backend-engineer-all-genders-berlin-hybrid-448170",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "64fc86110a386b8d": {
+      "title": "Backend Engineer (80-100%), (W/M/D)",
+      "company": "SPOUD AG",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/spoud-ag/backend-engineer-80-100-bern-301641",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "51d469380db96bfb": {
+      "title": "(Junior) Software Developer (m/w/d)",
+      "company": "Epic Brands GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/epic-brands-gmbh/junior-software-developer-berlin-27702",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "baf9b9fbc5496ae1": {
+      "title": "Software Engineering Intern: AI & Fullstack (m/w/d)",
+      "company": "Doctario GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineering-intern-ai-fullstack-munich-440810",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "0dcca6584b64262b": {
+      "title": "Machine Learning Engineer Intern - Computer Vision",
+      "company": "Harmattan Ai",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-engineer-intern-computer-vision-lausanne-175412",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "1e846315d24c3c5d": {
+      "title": "Software Engineer for Tech Startup (m/w/d)",
+      "company": "Livello GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/livello-gmbh/software-engineer-for-tech-startup-dusseldorf-216465",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "5a81936630823951": {
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "869f7caddfcee479": {
+      "title": "Software Engineer, New Grad - Frontend",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130927",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "e2f9ea10f0078323": {
+      "title": "Software Engineer, Core Technology",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7618977",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "241f85e1e30b2c6e": {
+      "title": "Software Engineer",
+      "company": "JWX",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/jwx/software-engineer-eindhoven-126645",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "0ec7627af03327ef": {
+      "title": "Fuse - AI Engineer, People Operations",
+      "company": "Silver.dev",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "bcc79262f4c908f6": {
+      "title": "Backend Engineer, Core Technology",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=6042172",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "d6a006b5b7b9895c": {
+      "title": "Software Engineer, High Availability and Disaster Recovery",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8197135",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "4006c58d89d1e3b4": {
+      "title": "Software Engineer, Metronome Infrastructure",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8231439",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "587c7fd59353bc4e": {
+      "title": "Operations Associate, New Grad (Mexico)",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7544547",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "13bae134c8ff2830": {
+      "title": "Product Manager: New Grad Accelerator",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7737124",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "90dc28463c683d2d": {
+      "title": "Security Engineer, New Grad",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8257892",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "7adb248b6c86f826": {
+      "title": "Software Engineer, Early Career — Immediate Start",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8212517",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "d872a119c34d1534": {
+      "title": "Software Engineer, Financial Business Insights",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7543868",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "2f571543e26708ec": {
+      "title": "Software Engineer, Intern",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "ac6cc2daf8b5173d": {
+      "title": "Software Engineer, Intern (Summer)",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "207cfad0a126fa7a": {
+      "title": "Software Engineer, Intern (Summer or Winter)",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8097801",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "c48cb65ce5e705a0": {
+      "title": "Software Engineer, Payin",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8185012",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
+    },
+    "7320983fe963b498": {
+      "title": "Software Engineer, Stripe Data Pipeline",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8209970",
+      "sent_at": "2026-12-16T04:51:48.195772+00:00"
     }
   },
   "runs": [
@@ -2219,6 +2394,24 @@
         "WeWorkRemotely": 449,
         "Ashby": 1373,
         "Greenhouse": 2873
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T04:51:48.195948+00:00",
+      "total_fetched": 5285,
+      "matched_count": 249,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 11,
+        "Jobicy": 100,
+        "RemoteOK": 100,
+        "Adzuna": 0,
+        "Arbeitnow": 600,
+        "Lever": 311,
+        "WeWorkRemotely": 455,
+        "Ashby": 1374,
+        "Greenhouse": 2877
       }
     }
   ]
