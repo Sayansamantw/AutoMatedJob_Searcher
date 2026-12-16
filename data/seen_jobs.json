@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T04:52:13.325194+00:00",
+  "updated_at_utc": "2026-12-16T05:37:01.755603+00:00",
   "seen": {
     "5e500959805a1688": {
       "title": "AI Engineer",
@@ -2352,6 +2352,181 @@
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=7975725",
       "sent_at": "2026-12-16T04:52:13.324722+00:00"
+    },
+    "1d0861bcc98d9397": {
+      "title": ".NET Backend Developer Júnior - REMOTO",
+      "company": "Verity",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/verity/jobs/net-backend-developer-junior-remoto?utm_source=api",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "dd6382c5d7739c76": {
+      "title": "Software Engineer, Youth Well-Being",
+      "company": "Openai",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "c06b22e9c5f466c4": {
+      "title": "Software Engineer, Security Business Enablement",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8175656",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "c922507a22c40ba1": {
+      "title": "Staff+ Software Engineer, Capacity Engineering",
+      "company": "Anthropic",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5310731008",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "470ebed7edcb4cec": {
+      "title": "Customs AI Integration & Automation Engineer (France)",
+      "company": "Customs Support Group",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "5af4dc247fc72482": {
+      "title": "Operations Engineer mit Schwerpunkt Monitoring (m/w/d) - Remote",
+      "company": "Medialine EuroTrade AG",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/medialine-eurotrade-ag/operations-engineer-mit-schwerpunkt-monitoring-remote-berlin-276419",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "7aa66149b468823a": {
+      "title": "Junior Data Analyst",
+      "company": "Careerstrengo",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/careerstrengo/junior-data-analyst-utrecht-423579",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "ec67c94af77bb468": {
+      "title": "Software Engineer: Fullstack & AI (m/w/d)",
+      "company": "Doctario GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/doctario-gmbh/software-engineer-fullstack-ai-munich-424495",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "4fd32c20faa44d2e": {
+      "title": "Medior Software Engineer",
+      "company": "BAS Group",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bas-group/medior-software-engineer-veghel-434694",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "d7a2180be85240f5": {
+      "title": "AI Engineer",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8144196",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "0ecce93cb49ce40c": {
+      "title": "Backend Engineer, Link",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8131144",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "f36926dd59111a86": {
+      "title": "Full Stack Engineer, Bridge",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8142764",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "1d9cc21739a4360b": {
+      "title": "Full Stack Engineer, Developer & End User Experience Platform",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=6567104",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "1bdc3d5d6a836874": {
+      "title": "Full Stack Engineer, Enterprise & Ecosystem",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8118929",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "adeeb143a46b2787": {
+      "title": "Full Stack Engineer, Enterprise Engineering",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "5f611f4e6862742f": {
+      "title": "Full Stack Engineer, Link",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=6447175",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "c2925859b7a1a6a4": {
+      "title": "Full Stack Engineer, Support Experience (Greater China Support)",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8039548",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "ed0459a387ca0835": {
+      "title": "Full Stack Engineer, Web Presence and Platform",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7436086",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "c2fd9aa8faca2c17": {
+      "title": "Software Engineer, Secure Devices",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7982720",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "4b3d1e32458a9edc": {
+      "title": "Software Engineer, Storage Integrations",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8231178",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "a9b6b9bf249f059f": {
+      "title": "Software Engineer, Stripe Tax",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8076626",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "d7847aa11a68ae4b": {
+      "title": "Product Lead, Support Experience",
+      "company": "Stripe",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332341",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "9dc4114f343a9b5c": {
+      "title": "Deployment Manager",
+      "company": "Zauber Technology GmbH",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/zauber-technology-gmbh/deployment-manager-berlin-36202",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "907a88d24c87ac09": {
+      "title": "Growth Lead, Social Impact (DataCamp Classrooms)",
+      "company": "Datacamp",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/datacamp/growth-lead-social-impact-datacamp-classrooms-london-100309",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
+    },
+    "6af9ac0dfd02ac81": {
+      "title": "Freelance Transcriptionist - Malay (Singapore)",
+      "company": "Perle",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/perle/jobs/freelance-transcriptionist-malay-singapore?utm_source=api",
+      "sent_at": "2026-12-16T05:37:01.755321+00:00"
     }
   },
   "runs": [
@@ -2605,6 +2780,24 @@
         "Arbeitnow": 600,
         "Greenhouse": 2877,
         "Ashby": 1374
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-16T05:37:01.755543+00:00",
+      "total_fetched": 5284,
+      "matched_count": 249,
+      "sent_count": 25,
+      "sources": {
+        "Himalayas": 20,
+        "Remotive": 11,
+        "RemoteOK": 100,
+        "Jobicy": 100,
+        "Adzuna": 0,
+        "WeWorkRemotely": 455,
+        "Arbeitnow": 600,
+        "Lever": 311,
+        "Ashby": 1374,
+        "Greenhouse": 2877
       }
     }
   ]
